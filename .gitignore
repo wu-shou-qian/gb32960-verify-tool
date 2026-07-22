@@ -1,0 +1,21 @@
+# ---- 构建产物 ----
+build/
+bin/
+
+# ---- Gradle 缓存 ----
+.gradle/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# ---- macOS ----
+.DS_Store
+**/.DS_Store
+
+# ---- 日志 ----
+*.log
