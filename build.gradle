@@ -6,7 +6,10 @@ plugins {
 
 group = 'com.example'
 version = '1.0.0'
-
+repositories {
+    maven { url 'https://maven.aliyun.com/repository/public' }
+    mavenCentral()
+}
 // 约束：产出 Java 8 字节码，匹配现有工程技术栈
 sourceCompatibility = '1.8'
 targetCompatibility = '1.8'
