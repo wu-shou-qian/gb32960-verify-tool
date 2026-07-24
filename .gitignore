@@ -17,5 +17,6 @@ bin/
 .DS_Store
 **/.DS_Store
 
-# ---- 日志 ----
+# ---- 运行时产物 ----
 *.log
+app.pid
